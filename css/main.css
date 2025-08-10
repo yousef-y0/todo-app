@@ -1,0 +1,61 @@
+body {
+    background-color: rgba(0, 0, 0, 0.87);  
+   color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+#head{
+    color: #3f1a1a;
+    font-size: 30px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+#add{
+    color:  #110000;
+}
+#validationMass{
+    color:rgba(255, 0, 0, 0.685);
+    font-family: 'Courier New', Courier, monospace;
+}
+#input_task{
+    border: 2px solid rgb(82, 0, 0);
+}
+#add_task_btn{
+    background-color:rgb(82, 0, 0) ;
+    color: rgb(0, 0, 0);
+}
+#add_task_btn:hover{
+    color: rgb(255, 255, 255);
+}
+#no_task{
+    color: rgba(255, 0, 0, 0.562);
+}
+
+.card{
+    padding: 10px;
+    background-color: #310000;
+    color: white;
+    font-weight: bold;
+    margin: 30px 0;
+}
+
+.card-body{
+      background-color: #6d6d6d;
+
+    border: 1px solid black;
+}
+.form-group{
+    margin: 10px  0px;
+}
+.form-controle {
+    margin: 10px  0px;
+}
+.none{
+    display: none;
+}
+.checked{
+    text-decoration: line-through;
+    background-color: gray  !important;
+}
+.card-header p {
+    color: #8d8d8dce;
+}

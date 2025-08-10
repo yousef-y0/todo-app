@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="./css/main.css">
+
+</head>
+
+<body>
+
+    
+    <!-- <H1 id="head" class="display-5 fw-bold text-center my-3">Day Tasks</H1> -->
+    <div class="container col-md-5">
+        <div class="card">
+             
+            <div class="card-body">
+                  <H1 id="head" class="display-5 fw-bold text-center my-3">Day Tasks</H1>
+                <div class="form-group">
+                    <label id="add"> Add Your Task</label>
+                    <input id="input_task" type="text" class="form-control" placeholder="inter your task">
+                    <div class="alert none " id="validationMass">
+                        
+                    </div>
+                </div>
+                <div class="d-grid">
+                    <button id="add_task_btn" class="btn">Add Task</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container col-md-6">
+        <div class="card">
+        
+            <div class="card-header">
+                <p id="count">  <span class="float-start"></span> </p>
+                <p id="check">
+                   <span class="my-3 none" >checked :</span>  
+                </p>
+                <p id="uncheck"> 
+              <span class="my-3 none" >Un checked :</span></p>
+             
+                <button id="deleteAllBtn" class="btn btn-danger float-end none ">Delete All</button>
+            </div>
+
+            <div class="card-body">
+                  <H1 id="head" class="display-6 fw-bold text-center my-3">New Task</H1>
+                <div id="no_task" class="alert">No Tasks add yet</div>
+                <div id="all_task" class="allTasks">
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <script src="./js/main.js"></script>
+</body>
+
+</html>
